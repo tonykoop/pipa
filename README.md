@@ -85,3 +85,9 @@ and future measured fabrication authority.
 - Not a substitute for measured reference-member review.
 - Not a Wolfram-runtime-validated model; the `.wl` files are source-only until
   an execution log and exported results are committed.
+
+## December 29, 2026 design review
+
+[Revision B packet and engineering review](docs/reviews/2026-12-29/README.md) · **REVISE** · three instruments and jigs.
+
+The verdict applies to this dated export only. Earlier studies retain their own dimensions and evidence. Fabrication and use remain unapproved.
