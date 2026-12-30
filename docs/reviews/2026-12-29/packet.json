@@ -1,0 +1,12 @@
+{
+  "instrument": "Pipa",
+  "revision": "B",
+  "date": "2026-12-29",
+  "original": "pipa-revision-B.zip",
+  "original_sha256": "746a1ddaae49d3611198dcc7fe4add27eb968ae6e06cb936d2afefe61bda5c1d",
+  "tracked": "pipa-revision-B-portable.zip",
+  "tracked_sha256": "370beab1f1cab022d13551dfdba0a47533c46442bddd1a51601d0da37b5efadb",
+  "manifest": "pipa-revision-B/MANIFEST.sha256",
+  "manifest_entries": 225,
+  "designer_response": "pipa-revision-B/change-log.md"
+}

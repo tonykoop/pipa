@@ -1,0 +1,1029 @@
+{
+  "instrument": "Pipa family and shared shop jigs",
+  "revision": "pipa-A",
+  "sources": {
+    "smallcad": {
+      "file": "pipa/small/pipa-small.step",
+      "sha256": "35c1d3c9124b00e88aca6a1ae3fc168380cfb78f62389420af211f39f691f962"
+    },
+    "smallbuy": {
+      "file": "pipa/small/source/build_it.tab.txt",
+      "sha256": "118ae9774d3545c2cff37c18a3eb82490f44b1f5b0e11e2b2cc8223129f11f18"
+    },
+    "smallasm": {
+      "file": "pipa/small/source/main.asm.txt",
+      "sha256": "be65570d0f529fc92c031ff51d7599827fd6434a8c999dabc149fe9add84417e"
+    },
+    "smallplan": {
+      "file": "pipa/small/build-plan.md",
+      "sha256": "f1f9c8c498b800a5cadc4f98bd27fb9def48873b1175aafe905a15859fa72ca8"
+    },
+    "standardcad": {
+      "file": "pipa/standard/pipa-standard.step",
+      "sha256": "ed780935c7c07d1bf351538ed5025870b2a876a62981d34edfaa74c8c23d842a"
+    },
+    "standardbuy": {
+      "file": "pipa/standard/source/build_it.tab.txt",
+      "sha256": "6c3f3769d9a22fd63adfb61c27a944d951e222e90d56913fbdd1dbbeaafd60ce"
+    },
+    "standardasm": {
+      "file": "pipa/standard/source/main.asm.txt",
+      "sha256": "f06385682c39c858c35c0653e8a78e97109d1a0d54476780e6cd62412c2afd2b"
+    },
+    "standardplan": {
+      "file": "pipa/standard/build-plan.md",
+      "sha256": "b4b6a86c63504ce152b2948a96dda460cec881261944c7162b1331de4d2732c4"
+    },
+    "largecad": {
+      "file": "pipa/large/pipa-large.step",
+      "sha256": "3be4311fe8ab11af4fce4b28e101e8ed932aaded40c0665bc011d9b77372e3c5"
+    },
+    "largebuy": {
+      "file": "pipa/large/source/build_it.tab.txt",
+      "sha256": "0f60360385c1d06db84edeca66f1837bbbd21a1cfe1f8d70fd223ca08b50a6fe"
+    },
+    "largeasm": {
+      "file": "pipa/large/source/main.asm.txt",
+      "sha256": "ca409f4a640161b998d81ebcd67d8fa35b9acb58fd357ec0e05a1bcbffa74b30"
+    },
+    "largeplan": {
+      "file": "pipa/large/build-plan.md",
+      "sha256": "668f929cc411a4330b08d839727881f4f8ae7c6761ace51e0058797b3a525d3f"
+    },
+    "jigscad": {
+      "file": "pipa/jigs/pipa-jigs.step",
+      "sha256": "714a68051e6c4d0d27fbffaf8b42519893cdb530ca414971c53e4f049ac4b8f7"
+    },
+    "jigsbuy": {
+      "file": "pipa/jigs/source/build_it.tab.txt",
+      "sha256": "c6f7296c9c423caca381419acb14522eacd2c12043816d035ae4a2bb4ff621c2"
+    },
+    "jigsasm": {
+      "file": "pipa/jigs/source/main.asm.txt",
+      "sha256": "00722bbe7df2b4b600f784a45302fb319818159f6b020e06402645b59dd2d438"
+    },
+    "jigsplan": {
+      "file": "pipa/jigs/build-plan.md",
+      "sha256": "da7b33a1401ad43624b7ae94d435c0fe558be5b37d879f7f8b2a610b12b2d94f"
+    },
+    "inv": {
+      "file": "inv",
+      "sha256": "31cbe08f7dc24af8dbd9fe9d6f92958acacf69837e9fb20251d4540b4c9d8e72"
+    },
+    "fast": {
+      "file": "fast",
+      "sha256": "5da49ec17f216ce745031d1ab563184cd5a17add8646c34c50560bac838d39c2"
+    },
+    "extra": {
+      "file": "extra",
+      "sha256": "33043ffba081f0d9a75b20ced4b13b85b3d8f560dc4a8793fb569fe8679dc9ef"
+    },
+    "check": {
+      "file": "check",
+      "sha256": "f3acda633265796d5c6d97b1b994975dfb55fd75363711163c1ecdc760f84a8f"
+    },
+    "inventory.py": {
+      "file": "inventory.py",
+      "sha256": "46fcba328361b892440521baab862643125c18e8f8391670b5a6c719763223cf"
+    },
+    "quick.py": {
+      "file": "quick.py",
+      "sha256": "eaa9cab564ad3ee7a8a7d6813791fa5afb8aad74dbf08d12eefebbb90f8c368d"
+    },
+    "verify.py": {
+      "file": "verify.py",
+      "sha256": "f2301a57248600c17be5f22ddf18fdd98d4e79120c83b1d88ae5abc65a124f52"
+    },
+    "extra.py": {
+      "file": "extra.py",
+      "sha256": "ce99a58e451ff285f86427c9cac60f494a6a4564282e1c056d2ccd6512c7ab34"
+    },
+    "manifest": {
+      "file": "pipa/files.sha256",
+      "sha256": "7d7da677676e17689c343dc1f7abd57ec67df881128228f9b28577196c260172"
+    },
+    "handoff": {
+      "file": "pipa/HANDOFF.md",
+      "sha256": "643de720ee8632921a034222b45ea76ee75876874cc040b94b7cebf9d275b946"
+    },
+    "string_bass_a": {
+      "file": "pipa/large/source/string_bass_a.part.txt",
+      "sha256": "cd24f6b1756d925a4ba21099e9f26971d7f72b8103646fa6c3f4505a243655c1"
+    },
+    "bridge": {
+      "file": "pipa/large/source/bridge.part.txt",
+      "sha256": "19b99199f754b5e76278150d565d7364219ae5110eb8cefd2645ece859c91b28"
+    },
+    "soundboard": {
+      "file": "pipa/large/source/soundboard.part.txt",
+      "sha256": "e0a48757c2806f72f45862a72a71542583a8f153485aa3a0a20d07016365e484"
+    },
+    "peg": {
+      "file": "pipa/large/source/peg.part.txt",
+      "sha256": "c31c5ebea91713331698375462e566ba32eab8d7f1df6d296fcf28dff3209f37"
+    },
+    "dowel": {
+      "file": "pipa/large/source/dowel.part.txt",
+      "sha256": "954482fc73e00a1d1fa94500749264d2ef39407cb5f3259881fb3821dac2e038"
+    },
+    "back": {
+      "file": "pipa/large/source/back.part.txt",
+      "sha256": "5a9207727e660748ae8b49cf0918ac1315c9308dd50962f3d7684c2a317021fb"
+    },
+    "nut": {
+      "file": "pipa/large/source/nut.part.txt",
+      "sha256": "aabd2abd870be715c7cca7f39bbeed3c1058079ee59ac9bc176484437bd2ed31"
+    },
+    "pegbox": {
+      "file": "pipa/large/source/pegbox.part.txt",
+      "sha256": "92d05c0fe7e832da42e3bf8ccfc3c8b2cd098d96e54baeef9807678bce16577f"
+    },
+    "back_plate": {
+      "file": "pipa/large/source/back_plate.part.txt",
+      "sha256": "3699ddcea94c6d1e8c947b82f8293a7754efdba580c89e1c33c11e92fad67527"
+    },
+    "fret": {
+      "file": "pipa/large/source/fret.part.txt",
+      "sha256": "4acf0b909a914acb8f840a1835fef2f4396dedb4225e942e336c5301f9f50e8f"
+    },
+    "shaper_block": {
+      "file": "pipa/jigs/source/shaper_block.part.txt",
+      "sha256": "623e9e285813122039633682302354c3c46a5ddb0390211877021605f3b2ebc7"
+    },
+    "shaper_cap": {
+      "file": "pipa/jigs/source/shaper_cap.part.txt",
+      "sha256": "689d2fb08d325e0da54d65f5a3d73ada721f43360d11dec2298ddccda8d6a6d0"
+    },
+    "tower_bar": {
+      "file": "pipa/jigs/source/tower_bar.part.txt",
+      "sha256": "56e1653c01fb2491edbcfbb966f9442dcdb432666fc9e139a9a6b2219c8da044"
+    },
+    "station_frame": {
+      "file": "pipa/jigs/source/station_frame.part.txt",
+      "sha256": "4e16349863638d34d40ab0ca416017b71ce4b58d91a5da9ff98775441b8c4c43"
+    },
+    "holder_jaw": {
+      "file": "pipa/jigs/source/holder_jaw.part.txt",
+      "sha256": "115cab713de72b589e9f31ee44a1ca49dd7da101ad05d419e20df80ded01deb2"
+    },
+    "cradle_31": {
+      "file": "pipa/jigs/source/cradle_31.part.txt",
+      "sha256": "85cc05957588dbf3457b780126224b1208927f11288a8bb478d3900eef0e6433"
+    },
+    "neck_rail_31": {
+      "file": "pipa/jigs/source/neck_rail_31.part.txt",
+      "sha256": "6eeee10c536f46697c0dca5e33c725bcf9ad7013645fb811bed739add5a54439"
+    },
+    "sled_31": {
+      "file": "pipa/jigs/source/sled_31.part.txt",
+      "sha256": "b60e30f32fc71ea1c1b612d13dc82f59a5435404b47201231234ed4d67024667"
+    },
+    "t_nut": {
+      "file": "pipa/jigs/source/t_nut.part.txt",
+      "sha256": "7552e1a8fa8e655c6d90bc41675c221489edf75e49a8b4e5869969ae8e5fcfca"
+    },
+    "star_knob": {
+      "file": "pipa/jigs/source/star_knob.part.txt",
+      "sha256": "d1f4586a8d0098e0957a7db1735e0cbd75c53b47735f29bd63256786c5e0bda9"
+    },
+    "entry_guard": {
+      "file": "pipa/jigs/source/entry_guard.part.txt",
+      "sha256": "62f60e7ae90d581682fef0dd9465afa450572956de9eb9d01a3e98fe4ffc94e3"
+    },
+    "lift": {
+      "file": "lift",
+      "sha256": "fcb93475da3f7577cacac5e3544fc267003bf518ac7632beb5c93808ef5c4349"
+    },
+    "lift.py": {
+      "file": "lift.py",
+      "sha256": "989b5263770e5bf57e96c73477ea43bb212b9eba536ca66258fb26dbbb747cad"
+    },
+    "data": {
+      "file": "data",
+      "sha256": "85014ddab5e77e7fa7cfa1625dd2d40c8b95a51efbfaa273e4400dbc7ffe5bdc"
+    },
+    "measure.py": {
+      "file": "measure.py",
+      "sha256": "9837c256bb8193d1fe7b970ef799538a517a7a9b7ec8c754822350b40f6b15e4"
+    },
+    "cap": {
+      "file": "pipa/jigs/source/cap_screw.part.txt",
+      "sha256": "5a6cfd2f912e7d1a04b5ddcb5134c436d2bca7cc206ef9e32f18230a3bc1a61c"
+    },
+    "motion": {
+      "file": "motion",
+      "sha256": "cae5b8f826f10335f8c260d868863828d790af041f2a84090b9c5e1ad909eeea"
+    },
+    "travel.py": {
+      "file": "travel.py",
+      "sha256": "e8976675f516df2fe760da5aa3225283571ff9ffd3186935da4190d2899397cd"
+    },
+    "smallstring_high_a": {
+      "file": "pipa/small/source/string_high_a.part.txt",
+      "sha256": "4aa96793067c563d643511c24b363dceaafa48d27f2bc0b32986d19b4e1f8a0c"
+    },
+    "smallstring_d": {
+      "file": "pipa/small/source/string_d.part.txt",
+      "sha256": "c002d57ee54b0c723541d4602f40c0e9ffa6024860214c0c4aa86ad02b4283c2"
+    },
+    "smallstring_bass_a": {
+      "file": "pipa/small/source/string_bass_a.part.txt",
+      "sha256": "ff7a6cad82ab05a93b117618b0281af9f5afbae8e4c828a2da3c5fcb34dc0631"
+    },
+    "smallstring_e": {
+      "file": "pipa/small/source/string_e.part.txt",
+      "sha256": "a1ec48fe58244e3c56de193f374b409293a935e2214be49c55484baeb75fd16a"
+    },
+    "standardstring_high_a": {
+      "file": "pipa/standard/source/string_high_a.part.txt",
+      "sha256": "8372a6d81a3743f139f5a240106b7e7c65b1e1d075c7da3bc1470d46575d6e4b"
+    },
+    "standardstring_d": {
+      "file": "pipa/standard/source/string_d.part.txt",
+      "sha256": "974d43b7a7c937eeeaa0ef9f8868ea2d919b093397ff4fd3648a0bd1580f6868"
+    },
+    "standardstring_bass_a": {
+      "file": "pipa/standard/source/string_bass_a.part.txt",
+      "sha256": "f3a6cca1b9f05790d04de69a627c61fc32c16181ca24ed6d06e64bb8b6b6ae4f"
+    },
+    "standardstring_e": {
+      "file": "pipa/standard/source/string_e.part.txt",
+      "sha256": "02af54efbc15447e4d8097a3c6a4231b771b0d199962b061b0808b6db2c2ec99"
+    },
+    "largestring_high_a": {
+      "file": "pipa/large/source/string_high_a.part.txt",
+      "sha256": "ed4d943b266d7bcafa6e01be7d6895028e118d75257f9ccf49aa3322253a8b69"
+    },
+    "largestring_d": {
+      "file": "pipa/large/source/string_d.part.txt",
+      "sha256": "0c915ed8df66b6e5ab731a9fe0dc2c675a66aa032c3faa832a2500b8ba286302"
+    },
+    "largestring_bass_a": {
+      "file": "pipa/large/source/string_bass_a.part.txt",
+      "sha256": "cd24f6b1756d925a4ba21099e9f26971d7f72b8103646fa6c3f4505a243655c1"
+    },
+    "largestring_e": {
+      "file": "pipa/large/source/string_e.part.txt",
+      "sha256": "795a54a13c9b4e1ac02f29e772c71faa30904d979d1a1e184ba7603728bf735c"
+    }
+  },
+  "maturity": "L1",
+  "coverage": {
+    "expected": [
+      "small",
+      "Cradle 25 with pins and nuts / small",
+      "Neck alignment beam / small",
+      "Cheek cauls / small",
+      "Body comb deck, rails and ribs / small",
+      "Neck comb deck, rails and ribs / small",
+      "Height sled and rails / small",
+      "Sanding beam / small",
+      "Peg station, frame and backer / small",
+      "Drill plate and bushings / small",
+      "Reamer tower and bearing / small",
+      "Peg shaper, cap and entry guard / small",
+      "Small-parts holder and crown bed / small",
+      "standard",
+      "Cradle 28 with pins and nuts / standard",
+      "Neck alignment beam / standard",
+      "Cheek cauls / standard",
+      "Body comb deck, rails and ribs / standard",
+      "Neck comb deck, rails and ribs / standard",
+      "Height sled and rails / standard",
+      "Sanding beam / standard",
+      "Peg station, frame and backer / standard",
+      "Drill plate and bushings / standard",
+      "Reamer tower and bearing / standard",
+      "Peg shaper, cap and entry guard / standard",
+      "Small-parts holder and crown bed / standard",
+      "large",
+      "Cradle 31 with pins and nuts / large",
+      "Neck alignment beam / large",
+      "Cheek cauls / large",
+      "Body comb deck, rails and ribs / large",
+      "Neck comb deck, rails and ribs / large",
+      "Height sled and rails / large",
+      "Sanding beam / large",
+      "Peg station, frame and backer / large",
+      "Drill plate and bushings / large",
+      "Reamer tower and bearing / large",
+      "Peg shaper, cap and entry guard / large",
+      "Small-parts holder and crown bed / large"
+    ],
+    "rows": [
+      {
+        "item": "small",
+        "depth": "sampled",
+        "detail": "25 in. Cherry blank 12 × 30.25 in overall, 1.26 mm depth reserve. Checked 32 stops, 5 braces, joint, taper, shorter shell, pins, B2 E3 F♯3 B3 and string reach. No complete cutting layout."
+      },
+      {
+        "item": "Cradle 25 with pins and nuts / small",
+        "depth": "sampled",
+        "detail": "Jig 1.1. Dome grid, shelf, pegbox and head seated and lifted 4 mm. Plate overlap 619.75 mm³. Pattern and bolt stack checked. No swept cutter or actual cork. PI-01/11/19."
+      },
+      {
+        "item": "Neck alignment beam / small",
+        "depth": "sampled",
+        "detail": "101 on bare joint. Lands at shoulder −145, −34 and +12 mm. Back and pegbox touch, board clears 1.588. Clamp at lands, wax and lift before blocks. No loaded straightness test."
+      },
+      {
+        "item": "Cheek cauls / small",
+        "depth": "sampled",
+        "detail": "102/103 repositioned to opposite bare cheeks, contact without overlap. Allow 1.588 cork each side and remove laterally after releasing cross clamp. No full clamp model."
+      },
+      {
+        "item": "Body comb deck, rails and ribs / small",
+        "depth": "sampled",
+        "detail": "Deck 35, both rails versus 26 frets, dry reference 6 and selected rigid lifts at 1/5/15 mm. Check tape and release after cure. Rib bonds and skew unswept. PI-15."
+      },
+      {
+        "item": "Neck comb deck, rails and ribs / small",
+        "depth": "sampled",
+        "detail": "Deck 47, both rails against six crowns. Hook vs support, installed nut control, lift before nut. Kerf and wet release unknown. PI-15."
+      },
+      {
+        "item": "Height sled and rails / small",
+        "depth": "sampled",
+        "detail": "Base 32, all 26 feet seated at 6.35 groove depth. Compare crest plane, screw restraint and upward removal. No raw square blank sweep. PI-07/14."
+      },
+      {
+        "item": "Sanding beam / small",
+        "depth": "sampled",
+        "detail": "104 centered, ±50 lateral and +30 longitudinal on 367 mm span. Both crests retained. Lift before unloading. No pressure or paper modeled."
+      },
+      {
+        "item": "Peg station, frame and backer / small",
+        "depth": "sampled",
+        "detail": "76–80,85–89 against aligned cheek. Side pad gap and upper clearance. Release knobs, retain work through inversion, recheck seats. PI-02."
+      },
+      {
+        "item": "Drill plate and bushings / small",
+        "depth": "sampled",
+        "detail": "78,81–84. Compared four axes and exit backing with solid-before-slot sequence. Remove plate vertically after releasing top knobs. No chuck or bit-point model. PI-02/09."
+      },
+      {
+        "item": "Reamer tower and bearing / small",
+        "depth": "sampled",
+        "detail": "90–94. Axis rays through plate and bar at all four projected sites, mirrored 2/4. Hand reaming, withdraw before moving bearing. Actual flute reach, inversion and stops unproved. PI-17."
+      },
+      {
+        "item": "Peg shaper, cap and entry guard / small",
+        "depth": "sampled",
+        "detail": "95–100 vs peg 61 at full approach and 0.4 mm withdrawal. Check taper, keel restraint, entry, guard and release. No spinning blank or jam test. PI-10/17."
+      },
+      {
+        "item": "Small-parts holder and crown bed / small",
+        "depth": "sampled",
+        "detail": "109–114. End up on base against step, six blocks and nut support vs display jaw, extreme translations, crowns 1 and 6 flat down. Unload jaw before lifting. No powered sweep. PI-16."
+      },
+      {
+        "item": "standard",
+        "depth": "sampled",
+        "detail": "28 in. Blank 13.25 × 33.5 in overall, 1.77 mm depth reserve. Checked 32 stops, 5 braces, joint, taper, hardware, A2 D3 E3 A3. No transferable strength result."
+      },
+      {
+        "item": "Cradle 28 with pins and nuts / standard",
+        "depth": "sampled",
+        "detail": "Jig 1.56. Dome grid, shelf, pegbox and head seated and lifted 4 mm. Plate overlap 617.63 mm³. Pattern and bolt stack checked. No swept cutter or actual cork. PI-01/11/19."
+      },
+      {
+        "item": "Neck alignment beam / standard",
+        "depth": "sampled",
+        "detail": "101 on bare joint. Lands at shoulder −145, −34 and +12 mm. Back and pegbox touch, board clears 1.588. Clamp at lands, wax and lift before blocks. No loaded straightness test."
+      },
+      {
+        "item": "Cheek cauls / standard",
+        "depth": "sampled",
+        "detail": "102/103 repositioned to opposite bare cheeks, contact without overlap. Allow 1.588 cork each side and remove laterally after releasing cross clamp. No full clamp model."
+      },
+      {
+        "item": "Body comb deck, rails and ribs / standard",
+        "depth": "sampled",
+        "detail": "Deck 60, both rails versus 26 frets, dry reference 6 and selected rigid lifts at 1/5/15 mm. Check tape and release after cure. Rib bonds and skew unswept. PI-15."
+      },
+      {
+        "item": "Neck comb deck, rails and ribs / standard",
+        "depth": "sampled",
+        "detail": "Deck 63, both rails against six crowns. Hook vs support, installed nut control, lift before nut. Kerf and wet release unknown. PI-15."
+      },
+      {
+        "item": "Height sled and rails / standard",
+        "depth": "sampled",
+        "detail": "Base 57, all 26 feet seated at 6.35 groove depth. Compare crest plane, screw restraint and upward removal. No raw square blank sweep. PI-07/14."
+      },
+      {
+        "item": "Sanding beam / standard",
+        "depth": "sampled",
+        "detail": "104 centered, ±50 lateral and +30 longitudinal on 406 mm span. Both crests retained. Lift before unloading. No pressure or paper modeled."
+      },
+      {
+        "item": "Peg station, frame and backer / standard",
+        "depth": "sampled",
+        "detail": "76–80,85–89 against aligned cheek. Side pad gap and upper clearance. Release knobs, retain work through inversion, recheck seats. PI-02."
+      },
+      {
+        "item": "Drill plate and bushings / standard",
+        "depth": "sampled",
+        "detail": "78,81–84. Compared four axes and exit backing with solid-before-slot sequence. Remove plate vertically after releasing top knobs. No chuck or bit-point model. PI-02/09."
+      },
+      {
+        "item": "Reamer tower and bearing / standard",
+        "depth": "sampled",
+        "detail": "90–94. Axis rays through plate and bar at all four projected sites, mirrored 2/4. Hand reaming, withdraw before moving bearing. Actual flute reach, inversion and stops unproved. PI-17."
+      },
+      {
+        "item": "Peg shaper, cap and entry guard / standard",
+        "depth": "sampled",
+        "detail": "95–100 vs peg 61 at full approach and 0.4 mm withdrawal. Check taper, keel restraint, entry, guard and release. No spinning blank or jam test. PI-10/17."
+      },
+      {
+        "item": "Small-parts holder and crown bed / standard",
+        "depth": "sampled",
+        "detail": "109–114. End up on base against step, six blocks and nut support vs display jaw, extreme translations, crowns 1 and 6 flat down. Unload jaw before lifting. No powered sweep. PI-16."
+      },
+      {
+        "item": "large",
+        "depth": "full",
+        "detail": "31.5 in. Longest span and reach, broadest plate, different string option. Traced all operations through G2 C3 D3 G3, including stock, two setups, closure, neck and head, finish, bridge, frets and winding. See scope and PI-01–19."
+      },
+      {
+        "item": "Cradle 31 with pins and nuts / large",
+        "depth": "sampled",
+        "detail": "Jig 1.66. Dome grid, shelf, pegbox and head seated and lifted 4 mm. Plate overlap 615.61 mm³. Pattern and bolt stack checked. No swept cutter or actual cork. PI-01/11/19."
+      },
+      {
+        "item": "Neck alignment beam / large",
+        "depth": "sampled",
+        "detail": "101 on bare joint. Lands at shoulder −145, −34 and +12 mm. Back and pegbox touch, board clears 1.588. Clamp at lands, wax and lift before blocks. No loaded straightness test."
+      },
+      {
+        "item": "Cheek cauls / large",
+        "depth": "sampled",
+        "detail": "102/103 repositioned to opposite bare cheeks, contact without overlap. Allow 1.588 cork each side and remove laterally after releasing cross clamp. No full clamp model."
+      },
+      {
+        "item": "Body comb deck, rails and ribs / large",
+        "depth": "sampled",
+        "detail": "Deck 70, both rails versus 26 frets, dry reference 6 and selected rigid lifts at 1/5/15 mm. Check tape and release after cure. Rib bonds and skew unswept. PI-15."
+      },
+      {
+        "item": "Neck comb deck, rails and ribs / large",
+        "depth": "sampled",
+        "detail": "Deck 73, both rails against six crowns. Hook vs support, installed nut control, lift before nut. Kerf and wet release unknown. PI-15."
+      },
+      {
+        "item": "Height sled and rails / large",
+        "depth": "sampled",
+        "detail": "Base 67, all 26 feet seated at 6.35 groove depth. Compare crest plane, screw restraint and upward removal. No raw square blank sweep. PI-07/14."
+      },
+      {
+        "item": "Sanding beam / large",
+        "depth": "sampled",
+        "detail": "104 centered, ±50 lateral and +30 longitudinal on 451 mm span. Low rail loses bearing by 0.058 mm at +30. Lift before unloading. No pressure or paper modeled."
+      },
+      {
+        "item": "Peg station, frame and backer / large",
+        "depth": "sampled",
+        "detail": "76–80,85–89 against aligned cheek. Side pad gap and upper clearance. Release knobs, retain work through inversion, recheck seats. PI-02."
+      },
+      {
+        "item": "Drill plate and bushings / large",
+        "depth": "sampled",
+        "detail": "78,81–84. Compared four axes and exit backing with solid-before-slot sequence. Remove plate vertically after releasing top knobs. No chuck or bit-point model. PI-02/09."
+      },
+      {
+        "item": "Reamer tower and bearing / large",
+        "depth": "sampled",
+        "detail": "90–94. Axis rays through plate and bar at all four projected sites, mirrored 2/4. Hand reaming, withdraw before moving bearing. Actual flute reach, inversion and stops unproved. PI-17."
+      },
+      {
+        "item": "Peg shaper, cap and entry guard / large",
+        "depth": "sampled",
+        "detail": "95–100 vs peg 61 at full approach and 0.4 mm withdrawal. Check taper, keel restraint, entry, guard and release. No spinning blank or jam test. PI-10/17."
+      },
+      {
+        "item": "Small-parts holder and crown bed / large",
+        "depth": "sampled",
+        "detail": "109–114. End up on base against step, six blocks and nut support vs display jaw, extreme translations, crowns 1 and 6 flat down. Unload jaw before lifting. No powered sweep. PI-16."
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "PI-01",
+      "severity": "blocker",
+      "basis": "measured",
+      "status": "open",
+      "title": "The installed back plate hits the cradle",
+      "location": "pipa/ small, standard, large — Assemble 4–6, 12 and jig 18, cradles 1.1/56/66",
+      "evidence": "STEP, mm. Rotate (x,y,z) to (x,z,−y), put tail at Y391.16 and face at Z63.50/69.85/69.85. Bare 1.49 clears at the shelf by 0.794, consumed by cork. The 1.524 plate 1.52 then penetrates even bare plywood by 0.730 at X12 relative to center, 10 above the shoulder. Common volumes 619.75/617.63/615.61 mm³, zero at +4 mm lift. The earlier corner relief works for the unplated box.",
+      "impact": "Bridge clamping after plating can rock or preload the joint. This is a seating failure even if the instrument lifts straight out.",
+      "action": "Specify a compatible support or assembly sequence and account for liner compression and glue squeeze-out.",
+      "test": "Compare dry seats before and after a plate dummy on each lined cradle. Require simultaneous intended support with no rock, transfer marks on the plate or forced extraction. Remove cauls and lift vertically after a protected glue trial.",
+      "source_ids": [
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "smallbuy",
+        "standardbuy",
+        "largebuy",
+        "fast",
+        "check",
+        "back_plate",
+        "data"
+      ]
+    },
+    {
+      "id": "PI-02",
+      "severity": "blocker",
+      "basis": "conflict",
+      "status": "open",
+      "title": "Peg station does not establish positive restraint",
+      "location": "pipa/ small, standard, large — Jigs 7–10,17 and pegbox drilling, frame 1.77",
+      "evidence": "STEP at the two frame datums, cheek on 6.35 backer. Frame and backer touch, plate remains 2.54 mm above the 35.56 work. Displayed 2.5 in front studs stop 2.858 mm clear at closest approach with hubs at frame. The scrap pad could take up clearance but has no dimensions or retention. The 18 mm ply option changes the frame stack by 2.1 mm. Base window is open under the four axes.",
+      "impact": "Side pressure alone leaves lift and breakthrough support unproved. Flipping the frame can lose the work datum.",
+      "action": "Specify captured pads, actual stack, backing and positive hold-down for both faces, including a repeatable flip and depth limit.",
+      "test": "With power isolated, gauge grip, engagement, exit and lift on a shaped solid dummy. Prove no shift under qualified loads, then compare four through axes before and after inversion. Stop on movement or breakthrough into hardware.",
+      "source_ids": [
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "check",
+        "extra",
+        "station_frame",
+        "star_knob",
+        "lift"
+      ]
+    },
+    {
+      "id": "PI-03",
+      "severity": "blocker",
+      "basis": "unverified",
+      "status": "needs-test",
+      "title": "Bridge peel capacity and string limits remain unknown",
+      "location": "pipa/ small, standard, large — Strings 1.3–6, bridge 47, saddle 48, board 2, braces 56–60, assembly 12 and 18–19",
+      "evidence": "The 3.99–4.00 mm ball exceeds the 2.381 bore and fits the 5.08 undercut. The wire rises through the lip then bends over the saddle. Internal ball-to-saddle forces cancel for the combined free body. Neckward pull about 17.8 mm above the board gives about 1.78 N m per 100 N before vertical correction, opening the low-Z tail edge and compressing the neckward side. STEP bridge and board touch. The cutaway, sound hole and sloped tail preclude a rectangular bond assumption. Generic paulownia properties give no across-grain peel or aged bond allowable. No hard over-tension stop.",
+      "impact": "Lip split, wood tear or progressive opening could release a loaded bridge. Slow tuning and glasses do not establish reserve.",
+      "action": "Bound each accepted string set, proof case and environment. Qualify bamboo grain, actual footprint, glue, board and internal bracing as a system.",
+      "test": "Require a qualified margin under asymmetric, sustained and excessive pull for each size using conditioned coupons and a shielded representative joint. Reject any growing edge gap, crack, slip or permanent set. No live tuning pending evidence.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "smallbuy",
+        "standardbuy",
+        "largebuy",
+        "fast",
+        "extra",
+        "bridge",
+        "soundboard",
+        "string_bass_a",
+        "lift",
+        "smallstring_high_a",
+        "smallstring_d",
+        "smallstring_bass_a",
+        "smallstring_e",
+        "standardstring_high_a",
+        "standardstring_d",
+        "standardstring_bass_a",
+        "standardstring_e",
+        "largestring_high_a",
+        "largestring_d",
+        "largestring_bass_a",
+        "largestring_e"
+      ]
+    },
+    {
+      "id": "PI-04",
+      "severity": "blocker",
+      "basis": "unverified",
+      "status": "needs-test",
+      "title": "Neck and pegbox need three independent load checks",
+      "location": "pipa/ small, standard, large — Back 1.1, pegbox 49, pegs 61–64 and beam 101",
+      "evidence": "The board sends load through its rebate into the cherry shell and integral neck. Nut force bears toward the support, winding force enters the cheeks and returns through side glue and shoulders around the 15.875 tongue. Equal nominal slot width gives zero fit allowance. STEP shows no gross root overlap. Neck depths 10 mm below shoulder are 27.27/27.26/27.25 mm. Similar local dimensions conceal different spans. No reproducible small or large joint check or general safety substantiation, and no transferable standard result in this packet. Prior review history cannot be established here.",
+      "impact": "Root bending, cheek splitting, glue creep or changing action under thrust can precede visible failure.",
+      "action": "Qualify the three routed sections including grain, fillet, bevel, actual bonded area, moisture, nut thrust and wedge forces separately.",
+      "test": "Require demonstrable margins and stable loaded alignment on each conditioned joint, including one-sided string and peg loads. Dry transfer both cheeks and shoulders first. Reject gapping, rocking, cracks or residual rotation.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "smallbuy",
+        "standardbuy",
+        "largebuy",
+        "fast",
+        "extra",
+        "pegbox",
+        "back",
+        "handoff",
+        "data"
+      ]
+    },
+    {
+      "id": "PI-05",
+      "severity": "major",
+      "basis": "measured",
+      "status": "open",
+      "title": "Bass string misses the last eight frets",
+      "location": "pipa/ small, standard, large — Body frets 1.37–44, assembly 15, body combs and sleds",
+      "evidence": "All left ends jump to X−13.97 mm at 25. Interpolating low string X from −12.7 at nut to −28.575 at saddle gives about −24.8 at 25 and −26.0 at 32. Deficit 10.8–12.1 mm, versus positive margin at 24. Intentional shortening may reserve these notes for upper courses.",
+      "impact": "The full four-course range is unavailable without substantial sideways deflection.",
+      "action": "Declare permitted courses per note or reconcile fret spans, stock, comb and sled support with the required range.",
+      "test": "Overlay all four centerlines and bend envelopes on all 32 tops per size. Verify every claimed stop has agreed edge margin and is reachable without pulling sideways to find a fret.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "smallasm",
+        "standardasm",
+        "largeasm",
+        "extra",
+        "fast",
+        "string_bass_a",
+        "smallstring_high_a",
+        "smallstring_d",
+        "smallstring_bass_a",
+        "smallstring_e",
+        "standardstring_high_a",
+        "standardstring_d",
+        "standardstring_bass_a",
+        "standardstring_e",
+        "largestring_high_a",
+        "largestring_d",
+        "largestring_bass_a",
+        "largestring_e"
+      ]
+    },
+    {
+      "id": "PI-06",
+      "severity": "major",
+      "basis": "conflict",
+      "status": "open",
+      "title": "Speaking contacts and compensation are unresolved",
+      "location": "pipa/ small, standard, large — Nut 45, support 46, saddle 48, assembly 7–19",
+      "evidence": "Bass STEP gap to saddle 0.3048 mm in each size and to nut over 0.11 mm. The tube is illustrative. Nut Zmin to saddle center is 634.746/710.946/799.846 mm, with another 1.524 mm to the neckward edge. For that edge, ideal unstretched cents error at 12 is −12.5/−11.1/−9.9 and at 32 −28.9/−25.8/−22.9. Center contact gives still flatter values. Nut offset is intentional. Stretch could compensate. Projected clearance above 1/12/32 is about 1.08/2.62/3.81 mm before lowering slots.",
+      "impact": "Rounding, board movement and player pressure can move the effective witness or cause buzzing. Static offsets alone cannot establish tuning.",
+      "action": "Define actual witness points and reserve adjustment by course. Include posture, target pressure, bend margin and reach, especially the large 41.7 mm first interval.",
+      "test": "Once structurally cleared, log all open and allowed stopped pitches against A440 equal temperament at agreed action and force, light and strong attack. Compare 12th harmonic and stopped octave. Require agreed cents limits, clean decay and relief through 32.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "extra",
+        "fast",
+        "nut",
+        "string_bass_a",
+        "largeplan",
+        "lift",
+        "smallstring_high_a",
+        "smallstring_d",
+        "smallstring_bass_a",
+        "smallstring_e",
+        "standardstring_high_a",
+        "standardstring_d",
+        "standardstring_bass_a",
+        "standardstring_e",
+        "largestring_high_a",
+        "largestring_d",
+        "largestring_bass_a",
+        "largestring_e"
+      ]
+    },
+    {
+      "id": "PI-07",
+      "severity": "major",
+      "basis": "conflict",
+      "status": "open",
+      "title": "Stock schedule cannot deliver the specified overheight",
+      "location": "pipa/ small, standard, large — Brace and fret cutting, all height sleds",
+      "evidence": "Installed braces and bars consume 32.9/37.0/41.4 in before kerf. Allow at least two 24 in lengths per instrument even where nesting software supplies a quantity. Bamboo stock height 0.750 in versus fret 7 at 0.7372/0.7371/0.7370 plus 0.03125 requested gives 0.01845/0.01835/0.01825 in short. Fret 8 also exceeds stock with allowance. Final height alone fits.",
+      "impact": "No specified leveling reserve at the high end. A thin or bowed strip could scrap the row.",
+      "action": "Publish cut counts and a measured cleanup budget including jointing and the actual abrasive stack.",
+      "test": "Nest all 26 numbered lengths plus spares and all five braces with measured kerf. Caliper the lowest usable thickness of each strip and prove the specified oversize before tapering.",
+      "source_ids": [
+        "smallbuy",
+        "standardbuy",
+        "largebuy",
+        "smallasm",
+        "standardasm",
+        "largeasm",
+        "fast",
+        "inv"
+      ]
+    },
+    {
+      "id": "PI-08",
+      "severity": "major",
+      "basis": "conflict",
+      "status": "open",
+      "title": "The purchase list needs a hardware reconciliation",
+      "location": "pipa/ small, standard, large — Buy versus assembly and bought parts",
+      "evidence": "Readable lists omit bought parts encoded elsewhere. Per instrument include four size-rated ball strings (33/36/40 in minima) and two 3/4 in head pins. Dowel source calls out birch, material maple, CAD Ø0.248 vs nominal 1/4, combined blind depth 0.80 in. Shared set has 18 T-nuts (12+2+2+2), 12 cradle pins at 2.6 and two station pins at 2.9 in, six 1/4-20 knobs (pairs of 3, 2.5, 2.25 in), four 5/16 ID bushings, one movable bearing, slotted blade and two 1/4-20 × 1.25 screws with inserts. The two sets of four blank bolts work serially. Sixteen #8 screws cover twelve sled holes plus two guard and two fence screws without waste fixtures.",
+      "impact": "Missing or substituted lengths can bottom, miss threads or misregister. Four bone blanks include a claimed spare, which depends on ripping multiple lanes from 3/8 with finite kerf.",
+      "action": "Issue one resolved size-specific list and one shared list, including cut yields, fits, purchased hardware, sheet counts and waste fasteners. Resolve material and measured reamer shank.",
+      "test": "Account for all installed instances and stock separately. Dry gauge every thread and blind seat, check head pins for glue escape and verify kerf layouts with the declared spare retained.",
+      "source_ids": [
+        "smallbuy",
+        "standardbuy",
+        "largebuy",
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "inv",
+        "dowel",
+        "t_nut",
+        "star_knob",
+        "handoff",
+        "motion",
+        "smallstring_high_a",
+        "smallstring_d",
+        "smallstring_bass_a",
+        "smallstring_e",
+        "standardstring_high_a",
+        "standardstring_d",
+        "standardstring_bass_a",
+        "standardstring_e",
+        "largestring_high_a",
+        "largestring_d",
+        "largestring_bass_a",
+        "largestring_e"
+      ]
+    },
+    {
+      "id": "PI-09",
+      "severity": "major",
+      "basis": "conflict",
+      "status": "open",
+      "title": "The first two maple rips consume the drill plate blank",
+      "location": "pipa/ small, standard, large — Shared jig stock, 4/4 maple cutting step",
+      "evidence": "Original Buy specifies 5.5 in usable, 6 in nominal. Taking 0.625 and 0.4375 full-length rips first leaves 4.4375 usable or even at full six only 4.9375 before saw loss. Required drill plate stock is 5 × 12.5 with grain lengthwise. Finished plate itself is 4.6 × 8.8.",
+      "impact": "The specified workholding blank disappears before machining.",
+      "action": "Reconcile actual stock width, cut order and full-size hold zones.",
+      "test": "Lay out all six blanks on one measured board in sequence, subtract every kerf and trim, and preserve the full drill plate screw and tab margins.",
+      "source_ids": [
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "inv"
+      ]
+    },
+    {
+      "id": "PI-10",
+      "severity": "blocker",
+      "basis": "conflict",
+      "status": "open",
+      "title": "Shaper screw length differs from the modeled clamp",
+      "location": "pipa/ small, standard, large — Shaper 95–100, jig steps 11–12 and 17",
+      "evidence": "Designation calls for 1/4-20 × 1.25 in but rod extrusion is 1.15. Against 0.60 bed-to-seat and 0.70 blind pilot the nominal remaining depth changes from 0.15 to 0.05 in before insert ends, thread lead and adhesive. The blade is 0.090 against a 0.089 pocket datum. Vise hand-planing avoids the narrow-edge saw operation. The entry guard clears the sampled peg by 0.964 mm but leaves an open cutting throat.",
+      "impact": "Bottoming can feel tight while the blade is loose. A hand can meet the edge during a slip or jam.",
+      "action": "Reconcile actual inserts, screws, bearing stack and blade adjustment limits. Retain vise, guard and brush controls and define safe hand clearance through the stroke.",
+      "test": "Qualified inspection must show positive bottom reserve and thread engagement at both screws, full blade retention under credible jam load and guarded entry and withdrawal. Reject blade movement or guard contact before any use.",
+      "source_ids": [
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "cap",
+        "shaper_cap",
+        "shaper_block",
+        "entry_guard",
+        "check",
+        "inv"
+      ]
+    },
+    {
+      "id": "PI-11",
+      "severity": "blocker",
+      "basis": "unverified",
+      "status": "needs-test",
+      "title": "Flip registration and hold-down lack a complete cut sequence",
+      "location": "pipa/ small, standard, large — Back steps 1–5 and jig 18",
+      "evidence": "Flat stock 44.45/50.8/50.8 minus STEP depth 43.192/49.027/49.027 leaves 1.26/1.77/1.77 mm. A 44.45 reach flat cutter cannot alone through-profile the two thicker sizes. A 50.8 reach ball tip has no extra reach there. The six tab locations and second-side cleanup are unspecified. Arbitrary mirrored holes need the cradle pattern, with pin X pairs ±5.2/5.8/6.5 in at 0.35 and ±2 at 27.6/31/34.9. Ø3/8 pins in nominal same holes project 46.99 mm above 19.05 base, 2.54 above small stock. Through bolts with 0.25 recess have nominal tips at bed level before washers, shifted by plywood variation. A flat uncut blank cannot seat over raised nest. Step 18 guide drilling follows installation of T-nuts and pins.",
+      "impact": "Waste, tabs or hardware can arrest seating or meet the cutter. Moving zero between cards and a lined cradle can remove the wall.",
+      "action": "Separate flat first op, pattern transfer before inserts, flip, dome support and final cleanup. Define tab bridges, measured clamp stack and safe depth and travel limits.",
+      "test": "Prove both sides with actual tool, collet, hood, bolts and clamps in a swept stock comparison. Require intact tabs, positive bed clearance, rated engagement and full retained surfaces. On a dummy check diagonal pin registration, no rock and thickness after each cut. Stop at any conflict.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "smallbuy",
+        "standardbuy",
+        "largebuy",
+        "fast",
+        "cradle_31"
+      ]
+    },
+    {
+      "id": "PI-12",
+      "severity": "major",
+      "basis": "measured",
+      "status": "open",
+      "title": "Post does not yet bear on the back in CAD",
+      "location": "pipa/ small, standard, large — Post 55, bracing and assembly 1–3",
+      "evidence": "Post touches the board but has 0.027/0.028/0.031 mm minimum gap to the back. All five bars touch the board. Small gaps may be intentional for fitting or filled by glue. The 1/16 overlength allows fitting. A straightedge sets length but does not show full foot bearing on the curved floor.",
+      "impact": "A point or unsupported post changes local stiffness and buzz risk. A long one can distort the board.",
+      "action": "Specify how to fit both ends, manage adhesive thickness and check the dry board with braces present before closing.",
+      "test": "Check contact transfer over the intended bearing areas and compare clamped and free flatness. Require no spring-up, rocking, unintended brace contact or preload beyond a defined limit.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "smallbuy",
+        "standardbuy",
+        "largebuy",
+        "fast",
+        "lift"
+      ]
+    },
+    {
+      "id": "PI-13",
+      "severity": "major",
+      "basis": "unverified",
+      "status": "needs-test",
+      "title": "Wall samples do not bound final shell thickness",
+      "location": "pipa/ small, standard, large — Back and cavity, rebate and tongue root",
+      "evidence": "On a positive-X grid every 8 × 10 mm, minimum front-to-back residual for hollow rays was 6.35 mm in 572/727/923 samples. Transverse rays gave side minima 9.21/8.85/9.42 mm. Subtracting board width from back width gives roughly 7.2 mm each side at widest spans, only a scale check. Axial thickness can exceed true normal thickness. Half-depth calipers cannot verify the final slope, rebate corner or fillet.",
+      "impact": "Thin local ligaments can be missed beside the hollow or after sanding, even with correct nominal center depth.",
+      "action": "Bound closest surfaces and actual removal after both setups, edge fairing and worst registration error.",
+      "test": "Map normal and shortest residuals including rim, hollow end and neck transition against a qualified minimum. Correlate with a sectioned dummy and reject any breach.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "fast",
+        "extra",
+        "back",
+        "largeplan"
+      ]
+    },
+    {
+      "id": "PI-14",
+      "severity": "major",
+      "basis": "unverified",
+      "status": "needs-test",
+      "title": "Sled height includes an undocumented abrasive allowance",
+      "location": "pipa/ small, standard, large — Sleds 32/57/67 and sanding beam 104",
+      "evidence": "All 78 finished feet seated in corresponding STEP grooves without common volume. Crest line above floor minus modeled height is 0.379–0.383 mm. Rail height tolerance alone is ±0.254 mm. Bare 508 mm beam spans 366.98/405.84/451.18 between crests, leaving only 28.4 mm each end on large when centered. Its 44.45 width cannot cover a 144.78 fret without lateral movement. Rail length is 167.64. At +30 mm longitudinal shift the inclined beam loses the low crest by 0.058 mm on large. The two smaller sizes retain contact. Centered crest intersections under 0.054 mm³ are consistent with using the peak-to-peak slope on rounded rails.",
+      "impact": "Paper thickness, tipping a loose taper, rocking past a crest or sanding only the middle changes action.",
+      "action": "Define strip thickness under load, retention, bare rail tracks, lateral coverage and stroke stops. Reconcile pre-leveling with the on-instrument pass.",
+      "test": "Run a full witness row without instrument glue. Require both rails bearing at both lateral extremes, all tops marked across usable width and measured heights within the agreed action budget after removal.",
+      "source_ids": [
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "fast",
+        "sled_31",
+        "largeplan",
+        "motion"
+      ]
+    },
+    {
+      "id": "PI-15",
+      "severity": "major",
+      "basis": "measured",
+      "status": "open",
+      "title": "Comb sequence depends on an empty nut seat",
+      "location": "pipa/ small, standard, large — Comb decks 35/47, 60/63, 70/73 and paired rails",
+      "evidence": "Rigid alignment to the crown slope puts each neck hook within 0.05 mm of the support and inside the installed nut by about 558–561 mm³ per rail. Normal assembly crowns precede the nut, which avoids this. Body rails have a reference for crown 6 as well as 7–32. Selected tops clear on lifting 1, 5 and 15 mm without the nut. A −5 mm overtravel control penetrates. Slot roof contact is sensitive to the prescribed 1/32 overheight.",
+      "impact": "Installing the nut early prevents seating or removal. A tall fret can hold the entire comb off its reference.",
+      "action": "Make the order explicit, use a dry reference at 6, control heights before transfer and keep tape, wax and squeeze-out clear of the teeth.",
+      "test": "Seat both rails across every numbered part on a dummy at actual kerf and glue thickness. Verify 6-to-7/19/32 within the stated 1/64 in and every note within the pitch budget. Lift after cure with no shifted fret or trapped hook before fitting the nut.",
+      "source_ids": [
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "fast",
+        "check",
+        "lift",
+        "neck_rail_31"
+      ]
+    },
+    {
+      "id": "PI-16",
+      "severity": "blocker",
+      "basis": "unverified",
+      "status": "needs-test",
+      "title": "Small-parts holder requires positive restraint across block heights",
+      "location": "pipa/ small, standard, large — Holder 109–114 and neck blocks 7–17",
+      "evidence": "STEP with head side against stop, foot to fence, end on base. Display jaw intersects block 1 by 175/147/148 mm³ and misses the shortest ridge. Translating to touch needs about 1.35 mm outward for block 1 and 0.52 inward for 6. Adjustable jaws explain this, but a parallel translation leaves the heel off the 0.5 in step. Slots provide sideways travel. No loaded heel and toe pose, drum envelope or capture on loss of grip is specified. The alternate tape-on-stick method has no rated retention. The same display pose intersects the nut support by 56.09 mm³ on each size.",
+      "impact": "The work can pivot or be drawn into the drum. Handles alone do not restrain it.",
+      "action": "Document adjustment, heel support, screw seating, stop direction and machine-approved restraint for each blank and nut support. Separate hand-only bone work.",
+      "test": "Power isolated, check the extremes and intermediate blanks with actual hardware through full travel and release. Require positive bearing and retention against qualified sanding reactions, with clear jaw, hands and handles. Reject any lift.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "holder_jaw",
+        "fast",
+        "check",
+        "largeplan",
+        "motion"
+      ]
+    },
+    {
+      "id": "PI-17",
+      "severity": "major",
+      "basis": "conflict",
+      "status": "open",
+      "title": "Reamer, shaper and winding need a shared stop gauge",
+      "location": "pipa/ small, standard, large — Pegbox 49, pegs 61–64, tower and shaper",
+      "evidence": "Ø10.16 to 8.975 over 35.56 mm is nominal 1:30 diameter, as is 10.16 to 8.89 over 38.1. Wide side sections leave 7.65 mm or more along Y at hole centers. The instrument reamer range ending at 0.40 in need not reach 0.4066 for the shaper. Jig list asks for ≥0.41. With collar start at entry the peg shares about 3.24 mm³ with the block, cleared by withdrawing 0.4 mm. A 0.1 mm diameter error moves seating about 3 mm. Wire ends are schematic, not a run through the centered cross drill.",
+      "impact": "Too much reaming moves the winding hole and can bottom the grip or crowd the cheeks. The fourth hole also needs clearance from the head dowels.",
+      "action": "Specify one measured tool including flute and shank length, fit gauge, maximum insertion, cross-hole datum and winding allowance.",
+      "test": "Gauge both cheeks and the shaper with the same taper. Verify full chalk bands, safe ligament to all bores and free rotation with cap and adjacent wraps. Reject creep past the stop or rubbing at tune.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "extra",
+        "fast",
+        "check",
+        "pegbox",
+        "peg",
+        "shaper_block",
+        "largeplan",
+        "data",
+        "lift"
+      ]
+    },
+    {
+      "id": "PI-18",
+      "severity": "blocker",
+      "basis": "unverified",
+      "status": "needs-test",
+      "title": "Router retention remains incomplete for internal waste",
+      "location": "pipa/ small, standard, large — Jig stock and cradle, station, tower and holder machining",
+      "evidence": "The original tab keeps the 34 in strip long for planing and invokes the machine minimum. After two 4.5 pieces about 25 in remains before kerf. Reserving a 4.1 in fence plus two 1 in hold zones nominally still leaves over 18. Retain the stricter planer limit. Drill plate, fence and bar specify screws and three tabs, and grips have tabs. Frame layers and base have internal windows. Outside tabs alone cannot hold cutouts if profiled, and the bar has underside grooves plus a top rim without an explicit second holding state.",
+      "impact": "An internal slug can come free or a flipped piece lose its restraint. The reported procedural changes address only part of the sequence.",
+      "action": "Specify pocket clearing or retained interiors, stock left at every flip and release after isolation. Apply the machine minimum after actual end losses.",
+      "test": "Review every waste island, screw and tab against tool and holder travel under the machine instructions. Require no free slug or short feed at any stage, including the final pass and demount.",
+      "source_ids": [
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "station_frame",
+        "tower_bar",
+        "inv"
+      ]
+    },
+    {
+      "id": "PI-19",
+      "severity": "major",
+      "basis": "calculated",
+      "status": "open",
+      "title": "Bridge clamp reach depends on the support path",
+      "location": "pipa/ small, standard, large — Cradles and instrument assembly 12",
+      "evidence": "Bridge Z midpoints are 64.77/74.30/83.82 mm from the tail. Add 86.36 to the cradle edge for a straight outside approach, giving 151–170 mm versus two stated 101.6 mm throats. Even the large saddle reaches Z106.55 without a cradle. The hand slot or an independent padded board might change the approach. Raising on blocks adds height access only.",
+      "impact": "Clamps may bear on the lip or distort a hollow panel instead of loading the bond.",
+      "action": "Show the actual clamp route, jaw bearing and compliant backing, with the plated assembly supported.",
+      "test": "Dry fit both complete clamps, supports and cauls. Verify distributed pressure by transfer, no board deformation beyond budget, unobstructed sound hole and accessible removal after cure.",
+      "source_ids": [
+        "smallcad",
+        "standardcad",
+        "largecad",
+        "inv",
+        "jigscad",
+        "jigsbuy",
+        "jigsasm",
+        "largeplan",
+        "extra"
+      ]
+    }
+  ],
+  "scope": "REVISE. Proceed with layout reconciliation and unpowered fit studies only. Preserve the relieved pegbox corners, common taper and three-land beam. All triples follow small, standard, large order. All 143 listed hashes passed. The STEP inventories contain 68 valid occurrences per instrument and 114 in the tooling set. Fixtures are alternatives in their own placements. The cavity is tooling geometry. Source tabs control purchasing and operations.\n\nLarge has the longest span, largest board and a baritone string option. The 108 × 6 in cherry schedule uses 37.5 + 2×24.25 + 6.5 + 4 + 2.5 = 99 in even in series, leaving 9 before kerfs. The 14.75 in joined width covers 355.70 mm. Center grain continues into the neck. Keep the corner frame through the dome, flip and rebate. Release tabs before shoulder fitting. Three boards give 361.95 × 685.8 mm for about 341.16 × 650.24 plus trim. Plane 9.525 to 7.938, match rebate and dry fit the 3 cross braces, 2 bars and post before closing. Keep the vent open under the lip. The solid pegbox gets pilots before the two-sided slot and alternating hand ream. Dry the shoulders and cheek fit, align and clamp before head dowels, plate or frets. The turned barrel, oval, stem and medallion require a dry stack before finish. Fit blocks and bone with the nut absent, mask glue and peg seats, then seat nut and saddle. Verify bridge backing before the 24 h hold. Reference body frets to 6 and the nut line, level and check every course. Fit caps and check winding before any staged pitch trial. The longest wire polylines use 30.03/33.03/36.53 in before winding. The listed minima leave about 2.97/2.97/3.47 in for wraps, trimming and real routing.\n\nEvidence root is work. STEP coordinates in mm, X across, Y into shell, Z toward head. inv records bounds. data records [distance mm, common mm³], fast cross-checks volumes and grid samples. Note fields are number, nut offset, top height, ideal cents, geometric action and bass overrun (positive misses), then sled contact and height residual where applicable and comb results. extra uses the opposite sign for bass margin and the neckward saddle edge. check, lift and motion supplement these. The initial bone pose was inverted and is excluded. Use check flat-foot-down. Negative lift in check is a deeper insertion control. Scripts alongside logs preserve transforms.",
+  "limitations": "Review only. No previous reviews consulted. No physical measurements, material allowables, manufacturer approvals, calibrated strings, native rebuild, complete CAM, loaded clamp simulation or continuous sweeps. Per-top comb comparisons allow individual seating, rigid samples use one slope. Tiny common volumes at tapered seats, rail crests and notch roofs are fit sensitivities. Sampled clearances do not qualify production. The procedural controls are visible, their history and efficacy remain unverified.",
+  "next_test": "Dry-register the large box on a shelf section with measured liner, first bare and then with the 1.524 mm plate dummy. Stop on lost dome bearing, rocking or trapped withdrawal. Repeat on 25 and 28 before accepting any shared process. No powered cutting or string loading authorized."
+}
